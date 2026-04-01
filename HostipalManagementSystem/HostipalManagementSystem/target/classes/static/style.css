@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: black;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    backdrop-filter: blur(10px);
+}
+
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: cyan;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: lime;
+}
+
+.view {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#output {
+    background: #111;
+    padding: 20px;
+    margin: 20px;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}

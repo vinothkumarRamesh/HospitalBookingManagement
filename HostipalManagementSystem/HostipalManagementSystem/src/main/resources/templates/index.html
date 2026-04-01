@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Appointment System</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>🏥 Hospital Management System</h1>
+
+<div class="container">
+    <div class="card">
+        <h2>Add Patient</h2>
+        <input type="text" id="pname" placeholder="Name">
+        <input type="number" id="page" placeholder="Age">
+        <button onclick="addPatient()">Add Patient</button>
+    </div>
+
+    <div class="card">
+        <h2>Add Doctor</h2>
+        <input type="text" id="dname" placeholder="Doctor Name">
+        <input type="text" id="specialization" placeholder="Specialization">
+        <button onclick="addDoctor()">Add Doctor</button>
+    </div>
+
+    <div class="card">
+        <h2>Book Appointment</h2>
+        <input type="number" id="patientId" placeholder="Patient ID">
+        <input type="number" id="doctorId" placeholder="Doctor ID">
+        <input type="text" id="date" placeholder="Date">
+        <button onclick="bookAppointment()">Book</button>
+    </div>
+</div>
+
+<div class="view">
+    <button onclick="getPatients()">View Patients</button>
+    <button onclick="getDoctors()">View Doctors</button>
+    <button onclick="getAppointments()">View Appointments</button>
+</div>
+
+<pre id="output"></pre>
+
+<canvas id="bg"></canvas>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="/script.js"></script>
+
+</body>
+</html>
